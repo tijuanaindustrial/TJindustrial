@@ -1,0 +1,1806 @@
+<!DOCTYPE html>
+
+
+
+<html lang="es">
+
+
+
+<head>
+
+
+
+<meta charset="UTF-8">
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<title>Tijuana Industrial</title>
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+
+<style>
+
+
+
+*{
+
+
+
+    margin:0;
+
+
+
+    padding:0;
+
+
+
+    box-sizing:border-box;
+
+
+
+    font-family:'Poppins', sans-serif;
+
+
+
+}
+
+
+
+body{
+
+
+
+    background:#07101f;
+
+
+
+    color:white;
+
+
+
+}
+
+
+
+/* HEADER */
+
+
+
+header{
+
+
+
+    width:100%;
+
+
+
+    background:#020817;
+
+
+
+    padding:20px 8%;
+
+
+
+    display:flex;
+
+
+
+    justify-content:space-between;
+
+
+
+    align-items:center;
+
+
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+
+
+
+    position:sticky;
+
+
+
+    top:0;
+
+
+
+    z-index:1000;
+
+
+
+}
+
+
+
+.logo{
+
+
+
+    line-height:1;
+
+
+
+}
+
+
+
+.logo h1{
+
+
+
+    font-size:48px;
+
+
+
+    color:white;
+
+
+
+    font-weight:800;
+
+
+
+}
+
+
+
+.logo span{
+
+
+
+    color:#0d6efd;
+
+
+
+}
+
+
+
+.logo p{
+
+
+
+    font-size:14px;
+
+
+
+    letter-spacing:2px;
+
+
+
+}
+
+
+
+nav a{
+
+
+
+    color:white;
+
+
+
+    text-decoration:none;
+
+
+
+    margin:0 18px;
+
+
+
+    font-weight:500;
+
+
+
+    transition:0.3s;
+
+
+
+}
+
+
+
+nav a:hover{
+
+
+
+    color:#0d6efd;
+
+
+
+}
+
+
+
+.phone{
+
+
+
+    font-size:18px;
+
+
+
+    color:white;
+
+
+
+}
+
+
+
+/* HERO */
+
+
+
+.hero{
+
+
+
+    min-height:100vh;
+
+
+
+    background:
+
+
+
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+
+
+
+    url('https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?q=80&w=1600');
+
+
+
+    background-size:cover;
+
+
+
+    background-position:center;
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    justify-content:space-between;
+
+
+
+    padding:70px 8%;
+
+
+
+    gap:50px;
+
+
+
+}
+
+
+
+.hero-text{
+
+
+
+    max-width:650px;
+
+
+
+}
+
+
+
+.hero-text small{
+
+
+
+    color:#0d6efd;
+
+
+
+    font-size:24px;
+
+
+
+    letter-spacing:3px;
+
+
+
+}
+
+
+
+.hero-text h2{
+
+
+
+    font-size:95px;
+
+
+
+    line-height:0.95;
+
+
+
+    margin:20px 0;
+
+
+
+    font-weight:800;
+
+
+
+}
+
+
+
+.hero-text p{
+
+
+
+    font-size:24px;
+
+
+
+    color:#d6d6d6;
+
+
+
+    line-height:1.7;
+
+
+
+    margin-bottom:40px;
+
+
+
+}
+
+
+
+.features{
+
+
+
+    display:flex;
+
+
+
+    gap:30px;
+
+
+
+    flex-wrap:wrap;
+
+
+
+    margin-top:40px;
+
+
+
+}
+
+
+
+.feature{
+
+
+
+    text-align:center;
+
+
+
+}
+
+
+
+.feature h4{
+
+
+
+    margin-top:10px;
+
+
+
+    font-size:16px;
+
+
+
+}
+
+
+
+.contact-box{
+
+
+
+    background:rgba(5,15,35,0.92);
+
+
+
+    padding:35px;
+
+
+
+    border-radius:20px;
+
+
+
+    width:350px;
+
+
+
+    border:1px solid rgba(255,255,255,0.08);
+
+
+
+    backdrop-filter:blur(10px);
+
+
+
+}
+
+
+
+.contact-box h3{
+
+
+
+    margin-bottom:25px;
+
+
+
+    color:#0d6efd;
+
+
+
+    font-size:30px;
+
+
+
+}
+
+
+
+.contact-box p{
+
+
+
+    margin:18px 0;
+
+
+
+    font-size:18px;
+
+
+
+}
+
+
+
+.qr{
+
+
+
+    margin-top:30px;
+
+
+
+    text-align:center;
+
+
+
+}
+
+
+
+.qr img{
+
+
+
+    width:180px;
+
+
+
+    border-radius:10px;
+
+
+
+    background:white;
+
+
+
+    padding:10px;
+
+
+
+}
+
+
+
+/* INDUSTRIES */
+
+
+
+.section{
+
+
+
+    padding:90px 8%;
+
+
+
+}
+
+
+
+.section-title{
+
+
+
+    text-align:center;
+
+
+
+    margin-bottom:60px;
+
+
+
+}
+
+
+
+.section-title h2{
+
+
+
+    font-size:48px;
+
+
+
+    color:#0d6efd;
+
+
+
+}
+
+
+
+.industries{
+
+
+
+    display:grid;
+
+
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+
+
+    gap:25px;
+
+
+
+}
+
+
+
+.industry{
+
+
+
+    background:#0b1730;
+
+
+
+    padding:35px;
+
+
+
+    text-align:center;
+
+
+
+    border-radius:15px;
+
+
+
+    transition:0.3s;
+
+
+
+    border:1px solid rgba(255,255,255,0.06);
+
+
+
+}
+
+
+
+.industry:hover{
+
+
+
+    transform:translateY(-8px);
+
+
+
+}
+
+
+
+/* SERVICES */
+
+
+
+.services{
+
+
+
+    display:grid;
+
+
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+
+
+    gap:25px;
+
+
+
+}
+
+
+
+.service{
+
+
+
+    background:white;
+
+
+
+    color:#07101f;
+
+
+
+    padding:40px;
+
+
+
+    border-radius:15px;
+
+
+
+    text-align:center;
+
+
+
+}
+
+
+
+.service h3{
+
+
+
+    margin:20px 0;
+
+
+
+    color:#0d6efd;
+
+
+
+}
+
+
+
+/* WHY */
+
+
+
+.why{
+
+
+
+    background:#081426;
+
+
+
+}
+
+
+
+.why-grid{
+
+
+
+    display:grid;
+
+
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+
+
+    gap:25px;
+
+
+
+    margin-top:50px;
+
+
+
+}
+
+
+
+.why-card{
+
+
+
+    text-align:center;
+
+
+
+}
+
+
+
+/* CTA */
+
+
+
+.cta{
+
+
+
+    background:white;
+
+
+
+    color:#07101f;
+
+
+
+    text-align:center;
+
+
+
+    padding:80px 8%;
+
+
+
+}
+
+
+
+.cta h2{
+
+
+
+    font-size:50px;
+
+
+
+    margin-bottom:20px;
+
+
+
+}
+
+
+
+.btn{
+
+
+
+    display:inline-block;
+
+
+
+    margin-top:25px;
+
+
+
+    padding:18px 45px;
+
+
+
+    background:#0d6efd;
+
+
+
+    color:white;
+
+
+
+    text-decoration:none;
+
+
+
+    border-radius:10px;
+
+
+
+    font-weight:600;
+
+
+
+    transition:0.3s;
+
+
+
+}
+
+
+
+.btn:hover{
+
+
+
+    background:#0056d6;
+
+
+
+}
+
+
+
+/* FOOTER */
+
+
+
+footer{
+
+
+
+    background:#020817;
+
+
+
+    padding:70px 8%;
+
+
+
+}
+
+
+
+.footer-grid{
+
+
+
+    display:grid;
+
+
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+
+
+    gap:40px;
+
+
+
+}
+
+
+
+footer h3{
+
+
+
+    margin-bottom:20px;
+
+
+
+    color:#0d6efd;
+
+
+
+}
+
+
+
+footer p,
+
+
+
+footer a{
+
+
+
+    color:#d1d1d1;
+
+
+
+    text-decoration:none;
+
+
+
+    line-height:2;
+
+
+
+}
+
+
+
+.copy{
+
+
+
+    text-align:center;
+
+
+
+    margin-top:50px;
+
+
+
+    color:#aaa;
+
+
+
+}
+
+
+
+/* MOBILE */
+
+
+
+@media(max-width:900px){
+
+
+
+header{
+
+
+
+    flex-direction:column;
+
+
+
+    gap:20px;
+
+
+
+}
+
+
+
+nav{
+
+
+
+    display:flex;
+
+
+
+    flex-wrap:wrap;
+
+
+
+    justify-content:center;
+
+
+
+}
+
+
+
+.hero{
+
+
+
+    flex-direction:column;
+
+
+
+    text-align:center;
+
+
+
+}
+
+
+
+.hero-text h2{
+
+
+
+    font-size:60px;
+
+
+
+}
+
+
+
+.contact-box{
+
+
+
+    width:100%;
+
+
+
+}
+
+
+
+.features{
+
+
+
+    justify-content:center;
+
+
+
+}
+
+
+
+}
+
+
+
+</style>
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+
+
+<div class="logo">
+
+
+
+<h1>TIJUANA <span>INDUSTRIAL</span></h1>
+
+
+
+<p>SERVICIO DE MAQUINADO</p>
+
+
+
+</div>
+
+
+
+<nav>
+
+
+
+<a href="#">Inicio</a>
+
+
+
+<a href="#">Servicios</a>
+
+
+
+<a href="#">Industrias</a>
+
+
+
+<a href="#">Cotización</a>
+
+
+
+<a href="#">Contacto</a>
+
+
+
+</nav>
+
+
+
+<div class="phone">
+
+
+
+📞 (664) 120 8300
+
+
+
+</div>
+
+
+
+</header>
+
+
+
+<section class="hero">
+
+
+
+<div class="hero-text">
+
+
+
+<small>SOMOS TU ALIADO EN</small>
+
+
+
+<h2>MAQUINADO INDUSTRIAL</h2>
+
+
+
+<p>
+
+
+
+Venta de materiales, herramienta y equipo industrial.
+
+
+
+Taller industrial con experiencia y precisión en cada proyecto.
+
+
+
+</p>
+
+
+
+<div class="features">
+
+
+
+<div class="feature">
+
+
+
+⚙️
+
+
+
+<h4>PRECISIÓN<br>Y CALIDAD</h4>
+
+
+
+</div>
+
+
+
+<div class="feature">
+
+
+
+🛡️
+
+
+
+<h4>COMPROMISO<br>Y CONFIANZA</h4>
+
+
+
+</div>
+
+
+
+<div class="feature">
+
+
+
+🚀
+
+
+
+<h4>TECNOLOGÍA<br>AVANZADA</h4>
+
+
+
+</div>
+
+
+
+<div class="feature">
+
+
+
+🏭
+
+
+
+<h4>EXPERIENCIA<br>INDUSTRIAL</h4>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="contact-box">
+
+
+
+<h3>CONTÁCTANOS</h3>
+
+
+
+<p>📞 (664) 120 8300</p>
+
+
+
+<p>📱 (664) 637 2804</p>
+
+
+
+<p>📧 tijuanaindustrial@hotmail.com</p>
+
+
+
+<p>🌐 www.tijuanaindustrial.com</p>
+
+
+
+<div class="qr">
+
+
+
+<img src="qr.png" alt="QR">
+
+
+
+<p style="margin-top:15px;">
+
+
+
+ESCANEA PARA VISITAR NUESTRO SITIO
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section">
+
+
+
+<div class="section-title">
+
+
+
+<h2>TRABAJAMOS PARA LAS INDUSTRIAS</h2>
+
+
+
+</div>
+
+
+
+<div class="industries">
+
+
+
+<div class="industry">🏥 MÉDICA</div>
+
+
+
+<div class="industry">💻 TECNOLÓGICA</div>
+
+
+
+<div class="industry">🚀 AEROESPACIAL</div>
+
+
+
+<div class="industry">⚙️ MOLDEO</div>
+
+
+
+<div class="industry">🏭 METAL MECÁNICA</div>
+
+
+
+<div class="industry">➕ Y MÁS...</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section" style="background:#f4f4f4; color:#07101f;">
+
+
+
+<div class="section-title">
+
+
+
+<h2>NUESTROS SERVICIOS</h2>
+
+
+
+</div>
+
+
+
+<div class="services">
+
+
+
+<div class="service">
+
+
+
+<h3>MAQUINADO INDUSTRIAL</h3>
+
+
+
+<p>
+
+
+
+Piezas de alta precisión con tecnología de vanguardia.
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+<div class="service">
+
+
+
+<h3>HERRAMIENTA Y EQUIPO</h3>
+
+
+
+<p>
+
+
+
+Venta de herramienta de corte, medición y más.
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+<div class="service">
+
+
+
+<h3>MATERIALES INDUSTRIALES</h3>
+
+
+
+<p>
+
+
+
+Materiales de alta calidad y rendimiento.
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+<div class="service">
+
+
+
+<h3>SUMINISTRO INDUSTRIAL</h3>
+
+
+
+<p>
+
+
+
+Abastecimiento confiable para la industria.
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+<div class="service">
+
+
+
+<h3>SERVICIO TÉCNICO</h3>
+
+
+
+<p>
+
+
+
+Soporte y asesoría especializada.
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+<div class="service">
+
+
+
+<h3>CONTROL DE CALIDAD</h3>
+
+
+
+<p>
+
+
+
+Procesos certificados para máxima precisión.
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section why">
+
+
+
+<div class="section-title">
+
+
+
+<h2>¿POR QUÉ ELEGIRNOS?</h2>
+
+
+
+</div>
+
+
+
+<div class="why-grid">
+
+
+
+<div class="why-card">
+
+
+
+🏆
+
+
+
+<h3>AÑOS DE EXPERIENCIA</h3>
+
+
+
+<p>Comprometidos con la excelencia.</p>
+
+
+
+</div>
+
+
+
+<div class="why-card">
+
+
+
+👥
+
+
+
+<h3>CLIENTES SATISFECHOS</h3>
+
+
+
+<p>Empresas líderes confían en nosotros.</p>
+
+
+
+</div>
+
+
+
+<div class="why-card">
+
+
+
+✅
+
+
+
+<h3>CALIDAD GARANTIZADA</h3>
+
+
+
+<p>Procesos industriales confiables.</p>
+
+
+
+</div>
+
+
+
+<div class="why-card">
+
+
+
+⏰
+
+
+
+<h3>ENTREGA CONFIABLE</h3>
+
+
+
+<p>Cumplimos tiempos y especificaciones.</p>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="cta">
+
+
+
+<h2>¿NECESITAS UNA COTIZACIÓN?</h2>
+
+
+
+<p>
+
+
+
+Envíanos los detalles de tu proyecto y te responderemos a la brevedad.
+
+
+
+</p>
+
+
+
+<a href="https://wa.me/526641208300" class="btn">
+
+
+
+SOLICITAR COTIZACIÓN
+
+
+
+</a>
+
+
+
+</section>
+
+
+
+<footer>
+
+
+
+<div class="footer-grid">
+
+
+
+<div>
+
+
+
+<h3>TIJUANA INDUSTRIAL</h3>
+
+
+
+<p>
+
+
+
+Venta de materiales, herramienta y equipo industrial.
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+<div>
+
+
+
+<h3>ENLACES</h3>
+
+
+
+<p><a href="#">Inicio</a></p>
+
+
+
+<p><a href="#">Servicios</a></p>
+
+
+
+<p><a href="#">Industrias</a></p>
+
+
+
+<p><a href="#">Contacto</a></p>
+
+
+
+</div>
+
+
+
+<div>
+
+
+
+<h3>CONTACTO</h3>
+
+
+
+<p>📞 (664) 120 8300</p>
+
+
+
+<p>📱 (664) 637 2804</p>
+
+
+
+<p>📧 tijuanaindustrial@hotmail.com</p>
+
+
+
+</div>
+
+
+
+<div>
+
+
+
+<h3>VISÍTANOS</h3>
+
+
+
+<img src="qr.png" width="150">
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="copy">
+
+
+
+© 2026 Tijuana Industrial - Todos los derechos reservados
+
+
+
+</div>
+
+
+
+</footer>
+
+
+
+</body>
+
+
+
+</html>
+
